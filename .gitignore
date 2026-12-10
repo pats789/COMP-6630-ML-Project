@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+*.pth
+*.npz
+ptv_dataset.csv
+.DS_Store
+Thumbs.db
